@@ -8,6 +8,7 @@ W nagłówku strony pojawia się nazwa wybranej stacji a poniżej wyświetlane s
  * Data i godzina wykonania pomiaru
  * Procent normy jaki stanowi zmierzona wartość
  * Stan powietrza 
+
 Stan powietrza mówi jak należy interpretować daną wartość powietrza i może przyjmować następujące wartości:
  * Bardzo dobry
  * Dobry
@@ -15,6 +16,7 @@ Stan powietrza mówi jak należy interpretować daną wartość powietrza i moż
  * Dostateczny
  * Zły
  * Bardzo zły
+
 Wskazania stacji pomiarowych wyświetlane są dla następujących związków:
  * Pył zawieszony PM10
  * Dwutlenek azotu NO2
@@ -23,6 +25,7 @@ Wskazania stacji pomiarowych wyświetlane są dla następujących związków:
  * Pył zawieszony PM2.5
  * Dwutlenek siarki SO2
  * Ozon O3
+
 Należy zwrócić uwagę na to iż nie każda stacja mierzy wszystkie wymienione związki. W sytuacji gdy dana stacja nie prowadzi pomiarów dla danego związku zamiast wartości pomiaru pojawia się znak "-".
 
 W stopce znajduje się przycisk "prześlij znajomemu" po kliknięciu którego użytkownik ma możliwość wysłania wiadomości SMS z danymi pomiarowymi.
