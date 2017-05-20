@@ -3,4 +3,5 @@ Po uruchomieniu się aplikacji oczom użytkownika powinna ukazać się strona st
 < tu ma być zdjęcie ze stroną startową aplikacji>
 
 Po kliknięciu na którąkolwiek ze stacji użytkownik zostaje przeniesiony na stronę na której znajdują się szczegółowe dane pomiarowe pochodzące z wybranej stacji.
+
 W lewym górnym rogu znajduje się przycisk menu. 
